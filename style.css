@@ -25,7 +25,6 @@
   --photo-w:calc(var(--photo-h)*var(--photo-cols)/var(--photo-rows));
   --photo-gap:44px;
   --bio-w:616px;
-  --year:52px;
   --slot:136px;
   --gap:24px;
   --area:10050;
@@ -81,9 +80,6 @@ main>h1+.cv{margin-top:0}
 .cv dd b{font-weight:600}
 .cv dd span{display:block}
 .cv dd b span{display:inline;color:inherit}
-.cv h3{margin-left:calc(var(--slot) + var(--gap));white-space:normal}
-.cv dl.venues{row-gap:0}
-.cv dl+h3{margin-top:var(--line)}
 @media (min-width:61.25em){
   .top,main{width:var(--block);margin-inline:auto}
   main{padding:var(--line) 0 calc(var(--line)*2)}
@@ -109,9 +105,6 @@ main>h1+.cv{margin-top:0}
   .cv dl{grid-template-columns:minmax(0,1fr);row-gap:0}
   .cv dd{margin-bottom:var(--line)}
   .cv dd:last-child{margin-bottom:0}
-  .cv h3{margin-left:0}
-  .cv dl.venues{grid-template-columns:var(--year) minmax(0,1fr);column-gap:0}
-  .cv dl.venues dd{margin-bottom:0}
 }
 @media (max-width:22em){nav{column-gap:20px;justify-content:flex-start}}
 dialog.zoom{border:0;padding:0;margin:0;background:none;color:inherit;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;overflow:hidden;cursor:zoom-out}
